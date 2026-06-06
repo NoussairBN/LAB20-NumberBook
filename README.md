@@ -355,16 +355,14 @@ Gson (via `GsonConverterFactory`) convertit automatiquement :
 
 ## Démonstration
 
-### Capture d'écran
-
-![NumberBook Screenshot](docs/media/demo_screenshot.png)
-
 ### 🎥 Vidéo de démonstration
 
 > La vidéo montre les fonctionnalités complètes de l'application :
 > chargement des contacts, synchronisation vers le serveur et recherche distante.
 
-![Demo](docs/media/demo_video.mp4)
+
+https://github.com/user-attachments/assets/a68c5300-65eb-4af1-814b-85a1efe09766
+
 
 ### Capture d'écran
 
